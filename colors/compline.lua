@@ -12,7 +12,7 @@ M.palette = {
    base6     = "#676d77",
    base7     = "#8b919a",
    base8     = "#e0dcd4",
-   fg        = "#f0efeb",
+   fg        = "#bdb395",
    fg_alt    = "#ccc4b4",
 
    grey      = "#3d424a",
@@ -63,8 +63,8 @@ function M.setup()
   local set = vim.api.nvim_set_hl
 
   -- Basic UI
-  set(0, 'Normal', { fg = p.fg, bg = "none" })
-  set(0, 'NormalNC', { fg = p.fg, bg = p.bg })
+  set(0, 'Normal', { fg = p.fg, bg = p.bg })
+  set(0, 'NormalNC', { fg = p.fg, bg = p.bg_alt })
   set(0, 'Cursor', { bg = p.skin })
   set(0, 'CursorLine', { bg = p.bg })
   set(0, 'CursorLineNr', { fg = p.base4 , bold = true })

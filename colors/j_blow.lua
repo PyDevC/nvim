@@ -7,7 +7,7 @@ M.palette = {
   bg_alt       = "#093136", -- tab.activeBackground / sideBarSectionHeader.background
   bg_border    = "#052c31", -- tab.border / editorGroup.border
   bg_input     = "#2A343E", -- input.background / dropdown.background
-  selection_bg = "#0000FF", -- editor.selectionBackground
+  selection_bg = "#00101F", -- editor.selectionBackground
   selection_hl = "#63878a", -- editor.selectionHighlightBackground
 
   fg           = "#bdb395", -- Primary yellowish-brown text (editor.foreground)
@@ -27,7 +27,7 @@ M.palette = {
   ice          = "#b7cadd", -- numbers / parameters / type names / builtins
   var_decl     = "#A5B5BC", -- variable.name
   constant     = "#70c5bf", -- constant.language (true, false, null)
-  error        = "#FF0000", -- invalid.illegal
+  error        = "#770a0a", -- invalid.illegal
 
   none         = "NONE",
 }
@@ -60,7 +60,7 @@ function M.colorscheme()
   local groups = {
     -- Basic UI
     Normal       = { fg = p.fg, bg = styles.transparency and p.none or p.bg },
-    NormalNC     = { fg = p.fg, bg = styles.transparency and p.none or p.bg_deep },
+    NormalNC     = { fg = p.fg, bg = styles.transparency and p.none or p.bg_dark },
     NormalFloat  = { fg = p.fg, bg = styles.transparency and p.none or p.bg_dark },
     FloatBorder  = { fg = p.accent, bg = styles.transparency and p.none or p.bg_dark },
     Cursor       = { fg = p.cursor_bg, bg = p.cursor },
@@ -71,7 +71,7 @@ function M.colorscheme()
     ColorColumn  = { bg = p.bg_dark },
     FoldColumn   = { fg = p.accent_dim, bg = styles.transparency and p.none or p.bg },
     SignColumn   = { fg = p.accent_dim, bg = styles.transparency and p.none or p.bg },
-    LineNr       = { fg = p.accent_dim, bg = styles.transparency and p.none or p.bg },
+    LineNr       = { fg = p.accent_dim },
     CursorLineNr = { fg = p.accent, bold = styles.bold },
     VertSplit    = { fg = p.bg_border, bg = styles.transparency and p.none or p.bg },
     WinSeparator = { fg = p.bg_border, bg = styles.transparency and p.none or p.bg },
@@ -99,8 +99,6 @@ function M.colorscheme()
     Underlined   = { underline = true },
 
     -- Messages & Diffs
-    ErrorMsg     = { fg = p.error, bg = p.bg_dark, bold = styles.bold },
-    WarningMsg   = { fg = p.accent, bg = p.bg_dark, bold = styles.bold },
     MoreMsg      = { fg = p.mint },
     ModeMsg      = { fg = p.fg, bold = styles.bold },
     Question     = { fg = p.ice },
